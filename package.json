@@ -35,7 +35,7 @@
     "@hono/mcp": "0.3.2",
     "@hono/zod-validator": "0.9.1",
     "@libsql/client": "0.18.0",
-    "@modelcontextprotocol/sdk": "1.32.1",
+    "@modelcontextprotocol/sdk": "1.32.2",
     "@phosphor-icons/react": "2.1.10",
     "@tailwindcss/postcss": "4.3.3",
     "@xyflow/react": "12.11.6",

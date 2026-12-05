@@ -25,7 +25,7 @@ importers:
         version: 0.11.0
       '@hono/mcp':
         specifier: 0.3.2
-        version: 0.3.2(@modelcontextprotocol/sdk@1.32.1(zod@4.5.4))(hono-rate-limiter@0.5.3(hono@4.13.7))(hono@4.13.7)(zod@4.5.4)
+        version: 0.3.2(@modelcontextprotocol/sdk@1.32.2(zod@4.5.4))(hono-rate-limiter@0.5.3(hono@4.13.7))(hono@4.13.7)(zod@4.5.4)
       '@hono/zod-validator':
         specifier: 0.9.1
         version: 0.9.1(hono@4.13.7)(zod@4.5.4)
@@ -33,8 +33,8 @@ importers:
         specifier: 0.18.0
         version: 0.18.0
       '@modelcontextprotocol/sdk':
-        specifier: 1.32.1
-        version: 1.32.1(zod@4.5.4)
+        specifier: 1.32.2
+        version: 1.32.2(zod@4.5.4)
       '@phosphor-icons/react':
         specifier: 2.1.10
         version: 2.1.10(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
@@ -1076,8 +1076,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@modelcontextprotocol/sdk@1.32.1':
-    resolution: {integrity: sha512-2DdE+SJDtzLEEWzY1ZjY7Q+VcPhcV1KisD3zI4u0XZyktsjHum1mwbMI+JaulUBi2OZk+KJAi2uPXzxichPkdw==}
+  '@modelcontextprotocol/sdk@1.32.2':
+    resolution: {integrity: sha512-SWsVtH/0vULSQStoZ6xxH2K09Li8fXYTMC64ZeogCdpZ3XSi1eCPOByV1OpuJxuI3OcmHhosDWYyii07tpPsLw==}
     engines: {node: '>=18'}
     peerDependencies:
       '@cfworker/json-schema': ^4.1.1
@@ -4024,9 +4024,9 @@ snapshots:
 
   '@floating-ui/utils@0.2.12': {}
 
-  '@hono/mcp@0.3.2(@modelcontextprotocol/sdk@1.32.1(zod@4.5.4))(hono-rate-limiter@0.5.3(hono@4.13.7))(hono@4.13.7)(zod@4.5.4)':
+  '@hono/mcp@0.3.2(@modelcontextprotocol/sdk@1.32.2(zod@4.5.4))(hono-rate-limiter@0.5.3(hono@4.13.7))(hono@4.13.7)(zod@4.5.4)':
     dependencies:
-      '@modelcontextprotocol/sdk': 1.32.1(zod@4.5.4)
+      '@modelcontextprotocol/sdk': 1.32.2(zod@4.5.4)
       hono: 4.13.7
       hono-rate-limiter: 0.5.3(hono@4.13.7)
       pkce-challenge: 5.0.1
@@ -4225,7 +4225,7 @@ snapshots:
   '@libsql/win32-x64-msvc@0.5.29':
     optional: true
 
-  '@modelcontextprotocol/sdk@1.32.1(zod@4.5.4)':
+  '@modelcontextprotocol/sdk@1.32.2(zod@4.5.4)':
     dependencies:
       '@hono/node-server': 2.1.0(hono@4.13.7)
       ajv: 8.20.0
